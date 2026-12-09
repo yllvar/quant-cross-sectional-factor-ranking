@@ -1,0 +1,10 @@
+should:
+  - "Rank these 30 stocks by 12-1 momentum, buy top quintile, short bottom"
+  - "Backtest buying last week's losers and shorting the winners weekly"
+  - "Hold the calmest 30% of this universe by volatility"
+  - "Long low-beta, short high-beta, beta-neutral — run it"
+should_not:
+  - "Go long each asset class only when its 12-month return is positive"  # -> trend-following-gtaa
+  - "Trade the KO/PEP spread when the z-score exceeds 2"  # -> pairs-statistical-arbitrage
+  - "Scale SPY exposure to 15% target volatility"  # -> volatility-targeting-risk-parity
+  - "Why does cross-sectional momentum exist? Explain simply"  # -> strategy-explainer
